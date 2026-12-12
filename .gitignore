@@ -1,0 +1,26 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# Node
+node_modules/
+.next/
+dist/
+
+# macOS
+.DS_Store
+
+# Проекты Build Day — у каждого свой git
+event/*/
+event/current
